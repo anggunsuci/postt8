@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "929953085014",
+    "firebase_url": "https://post8pmob-49a9c-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "post8pmob-49a9c",
+    "storage_bucket": "post8pmob-49a9c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929953085014:android:7e4a5be4dacd6ff0de6df7",
+        "android_client_info": {
+          "package_name": "com.anggun.postt8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0HoAJy5qNk_cUJPUFx6B6bVMLKBFkcVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
